@@ -1,0 +1,8 @@
+This is the source of the Android client of CopperCube. 
+
+You can use it for extending it and creating your own games with it. See license.txt.
+
+Some overview:
+- This is an Android Studio Project. You need the Android Studio SDK for it to work.
+- In the 'app\src\main\assets' folder, you'll find a file named "def.ccb". Replace it with your own CopperCube file, to make it play your game.
+- The Android client basically works very much like the CopperLicht SDK, which is the WebGL client of CopperCube. Refer to its documentation for questions.
